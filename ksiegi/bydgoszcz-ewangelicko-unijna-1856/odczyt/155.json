@@ -214,7 +214,7 @@
    "str": [155],
    "margines": "",
    "kolumny": ["den 25.ten", "", "", "", "220.", "", "", ""],
-   "tekst": ["August", "Bromberg", "todt geborner Sohn|Morgens 9 Uhr.", "Sohn", "Maurerge-|sell", "Ferdinand|Thiem", "Pauline geb.|Czisterska", "todt geboren", "die Hebamme Kaspam[?]"],
+   "tekst": ["August", "Bromberg", "todt geborner Sohn|Morgens 9 Uhr.", "Sohn", "Maurerge-|sell", "Ferdinand|Thiem", "Pauline geb.|Czisterska", "todt geboren", "die Hebamme Kasparn"],
    "data": "1856-08-25",
    "data_aktu": "",
    "miejsce": "Bydgoszcz",
@@ -222,9 +222,9 @@
     ["zmarły", "", "Thiem", "", "", "martwo urodzony", "Bydgoszcz"],
     ["ojciec", "Ferdynand", "Thiem", "", "", "czeladnik murarski", ""],
     ["matka", "Paulina", "Thiem", "Czisterska", "", "", ""],
-    ["zgłaszający", "", "Kaspam", "", "", "akuszerka", ""]
+    ["zgłaszający", "", "Kasparn", "", "", "akuszerka", ""]
    ],
-   "uwagi": "Urodzony martwy o 9 rano. Zgłosiła akuszerka, nazwisko niepewne."
+   "uwagi": "Urodzony martwy o 9 rano. Zgłosiła akuszerka Kasparn."
   }
  ],
  "inne": ""

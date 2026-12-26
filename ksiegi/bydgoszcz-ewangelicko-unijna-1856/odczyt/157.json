@@ -196,7 +196,7 @@
    "str": [157],
    "margines": "",
    "kolumny": ["den 11.ten", "", "", "", "232.", "", "", ""],
-   "tekst": ["September", "Rupienice", "todt geborner Sohn|Morgens 6 Uhr.", "Sohn", "Arbeits-|mann", "Hermann|Büttlinger", "Amalie geb.|Roback", "todt geboren", "die Hebamme Kaspam[?]"],
+   "tekst": ["September", "Rupienice", "todt geborner Sohn|Morgens 6 Uhr.", "Sohn", "Arbeits-|mann", "Hermann|Büttlinger", "Amalie geb.|Roback", "todt geboren", "die Hebamme Kasparn"],
    "data": "1856-09-11",
    "data_aktu": "",
    "miejsce": "Rupienica",
@@ -204,9 +204,9 @@
     ["zmarły", "", "Büttlinger", "", "", "martwo urodzony", "Rupienica"],
     ["ojciec", "Herman", "Büttlinger", "", "", "robotnik", ""],
     ["matka", "Amalia", "Büttlinger", "Roback", "", "", ""],
-    ["zgłaszający", "", "Kaspam", "", "", "akuszerka", ""]
+    ["zgłaszający", "", "Kasparn", "", "", "akuszerka", ""]
    ],
-   "uwagi": "Urodzony martwy o 6 rano (nr 696 w chrztach). Zgłosiła akuszerka, nazwisko niepewne."
+   "uwagi": "Urodzony martwy o 6 rano (nr 696 w chrztach). Zgłosiła akuszerka Kasparn."
   },
   {
    "typ": "Z",
