@@ -46,7 +46,7 @@
    "str": [152],
    "margines": "",
    "kolumny": ["den 9.ten", "", "8.", "6.", "193.", "", "", ""],
-   "tekst": ["Juli", "Kiwitzblott", "Hermann Golz|geb. 3/11. 55", "Sohn", "Eigenthü-|mer", "Johann|Golz.", "Louise geb.|Krüger", "Krämpfe", "der Lehrer Kolz[?]"],
+   "tekst": ["Juli", "Kiwitzblott", "Hermann Golz|geb. 3/11. 55", "Sohn", "Eigenthü-|mer", "Johann|Golz.", "Louise geb.|Krüger", "Krämpfe", "der Lehrer Holz"],
    "data": "1856-07-09",
    "data_aktu": "",
    "miejsce": "Kiwitsblott",
@@ -54,9 +54,9 @@
     ["zmarły", "Herman", "Golz", "", "8 miesięcy 6 dni", "", "Kiwitsblott"],
     ["ojciec", "Jan", "Golz", "", "", "właściciel", ""],
     ["matka", "Ludwika", "Golz", "Krüger", "", "", ""],
-    ["zgłaszający", "", "Kolz[?]", "", "", "nauczyciel", ""]
+    ["zgłaszający", "", "Holz", "", "", "nauczyciel", ""]
    ],
-   "uwagi": "Urodzony 3 XI 1855. Zmarł na konwulsje. Zgłosił nauczyciel, nazwisko niepewne (Kolz albo Holz)."
+   "uwagi": "Urodzony 3 XI 1855. Zmarł na konwulsje. Zgłosił nauczyciel Holz."
   },
   {
    "typ": "Z",
