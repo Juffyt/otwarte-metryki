@@ -216,7 +216,7 @@
    "str": [153],
    "margines": "",
    "kolumny": ["den 3.ten", "", "", "8.", "207.", "", "", ""],
-   "tekst": ["August", "Cziskowke|Mühle", "Julius Emil Mattard|geb. 25/7. 56.", "Sohn", "Papiermacher|gesell.", "Carl|Mattard", "Maria geb.|Maydau", "Krämpfe", "die Hebamme Stork."],
+   "tekst": ["August", "Cziskowke|Mühle", "Julius Emil Mattard|geb. 25/7. 56.", "Sohn", "Papiermacher|gesell.", "Carl|Mattard", "Maria geb.|Maydau", "Krämpfe", "die Hebamme Skork."],
    "data": "1856-08-03",
    "data_aktu": "",
    "miejsce": "Czyżkówko",
@@ -224,9 +224,9 @@
     ["zmarły", "Juliusz Emil", "Mattard", "", "8 dni", "", "Czyżkówko"],
     ["ojciec", "Karol", "Mattard", "", "", "czeladnik papierniczy", ""],
     ["matka", "Maria", "Mattard", "Maydau", "", "", ""],
-    ["zgłaszający", "", "Stork", "", "", "akuszerka", ""]
+    ["zgłaszający", "", "Skork", "", "", "akuszerka", ""]
    ],
-   "uwagi": "Urodzony 25 VII 1856. Zmarł na konwulsje. Zgłosiła akuszerka Stork."
+   "uwagi": "Urodzony 25 VII 1856. Zmarł na konwulsje. Zgłosiła akuszerka Skork."
   }
  ],
  "inne": ""
