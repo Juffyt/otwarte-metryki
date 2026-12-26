@@ -114,7 +114,7 @@
    "str": [162],
    "margines": "",
    "kolumny": ["den 18.ten", "", "", "", "260.", "", "", ""],
-   "tekst": ["October", "Bromberg", "todt geborner Sohn|Morgens 12[?] Uhr", "Zwillings|Sohn", "Schiffseig-|ner", "Heinrich|Ludwig", "Friedericke geb.|Schlei", "todt geboren", "der Vater"],
+   "tekst": ["October", "Bromberg", "todt geborner Sohn|Morgens 6½ Uhr", "Zwillings|Sohn", "Schiffseig-|ner", "Heinrich|Ludwig", "Friedericke geb.|Schlei", "todt geboren", "der Vater"],
    "data": "1856-10-18",
    "data_aktu": "",
    "miejsce": "Bydgoszcz",
@@ -123,7 +123,7 @@
     ["ojciec", "Henryk", "Ludwig", "", "", "właściciel statku", ""],
     ["matka", "Fryderyka", "Ludwig", "Schlei", "", "", ""]
    ],
-   "uwagi": "Urodzony martwy, jedno z bliźniąt; godzina poprawiana, odczyt niepewny."
+   "uwagi": "Urodzony martwy, jedno z bliźniąt; godzina poprawiana w księdze. Zob. chrzest nr 809."
   },
   {
    "typ": "Z",
