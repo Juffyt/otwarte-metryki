@@ -19,7 +19,7 @@
    "osoby": [
     ["zmarły", "Daniel", "Graul", "", "72 lata", "chałupnik, żonaty", "Szwederowo"],
     ["żona", "Zuzanna", "Graul", "Dahse", "", "", ""],
-    ["zgłaszająca", "", "Meyer", "", "", "córka, żona murarza", ""]
+    ["zgłaszający", "", "Meyer", "", "", "córka, żona murarza", ""]
    ],
    "uwagi": "Zmarł ze starości; zostawił żonę i pięcioro dzieci, w tym jedno małoletnie. Zgłosiła córka, żona murarza Meyera."
   },
@@ -36,7 +36,7 @@
    "osoby": [
     ["zmarła", "", "Domke", "", "", "martwo urodzona, nieślubna", "Bydgoszcz"],
     ["matka", "Joanna", "Domke", "Domke", "", "", ""],
-    ["zgłaszająca", "", "Gang", "", "", "akuszerka", ""]
+    ["zgłaszający", "", "Gang", "", "", "akuszerka", ""]
    ],
    "uwagi": "Martwo urodzona o 1 w nocy, nieślubna. Zgłosiła akuszerka Gang."
   },
@@ -136,7 +136,7 @@
    "miejsce": "Podlask",
    "osoby": [
     ["zmarły", "Franciszek", "Steinke", "", "69 lat 3 miesiące", "dożywotnik, wdowiec", "Podlask"],
-    ["zgłaszająca", "", "Steinke", "", "", "synowa, wdowa", ""]
+    ["zgłaszający", "", "Steinke", "", "", "synowa, wdowa", ""]
    ],
    "uwagi": "Zmarł ze starości; zostawił pełnoletnią córkę. Zgłosiła synowa, wdowa Steinke."
   },
@@ -152,7 +152,7 @@
    "miejsce": "Górzyskowo",
    "osoby": [
     ["zmarły", "Wilhelm", "Heller", "", "35 lat", "czeladnik ciesielski, kawaler", "Górzyskowo"],
-    ["zgłaszająca", "", "Salomon", "", "", "wdowa", ""]
+    ["zgłaszający", "", "Salomon", "", "", "wdowa", ""]
    ],
    "uwagi": "Zmarł na wysoką gorączkę. Zgłosiła wdowa Salomon."
   },
@@ -201,7 +201,7 @@
    "osoby": [
     ["zmarła", "Berta Olga Amanda", "Koppe", "", "1 rok 3 miesiące 8 dni", "nieślubna", "Bydgoszcz"],
     ["matka", "Augusta", "Koppe", "Koppe", "", "", ""],
-    ["zgłaszająca", "", "Koppe", "", "", "babka, wdowa", ""]
+    ["zgłaszający", "", "Koppe", "", "", "babka, wdowa", ""]
    ],
    "uwagi": "Urodzona 1 III 1855, nieślubna, choć numer wpisano w kolumnie dzieci ślubnych. Zmarła przy ząbkowaniu. Zgłosiła babka, wdowa Koppe."
   }

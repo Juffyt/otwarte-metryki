@@ -84,7 +84,7 @@
    "miejsce": "Sitno",
    "osoby": [
     ["zmarły", "Andrzej", "Köpernick", "", "71 lat", "pasterz, kawaler", "Sitno"],
-    ["zgłaszająca", "Henrietta", "Krause", "Köpernick", "", "siostra, wdowa z Klein Wolfhals", ""]
+    ["zgłaszający", "Henrietta", "Krause", "Köpernick", "", "siostra, wdowa z Klein Wolfhals", ""]
    ],
    "uwagi": "Zmarł ze starości; nie zostawił potomstwa. Zgłosiła siostra, wdowa Henriette Krause z Klein Wolfhals."
   },
@@ -135,7 +135,7 @@
    "osoby": [
     ["zmarła", "Matylda Fryderyka", "Rehbein", "", "4 miesiące 5 dni", "nieślubna", "Bydgoszcz"],
     ["matka", "Szarlotta", "Rehbein", "Rehbein", "", "", ""],
-    ["zgłaszająca", "", "Rothkant", "", "", "żona robotnika", ""]
+    ["zgłaszający", "", "Rothkant", "", "", "żona robotnika", ""]
    ],
    "uwagi": "Nieślubna, ochrzczona w Koronowie. Zmarła z wyniszczenia. Zgłosiła żona robotnika Rothkanta."
   },

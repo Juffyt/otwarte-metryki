@@ -18,7 +18,7 @@
    "miejsce": "Bydgoszcz",
    "osoby": [
     ["zmarła", "Otylia", "Schmidt", "von Kolbe", "47 lat 6 miesięcy 9 dni", "wdowa po poruczniku", "Bydgoszcz"],
-    ["zgłaszająca", "Emma", "Schmidt", "", "", "córka", ""]
+    ["zgłaszający", "Emma", "Schmidt", "", "", "córka", ""]
    ],
    "uwagi": "Wdowa po poruczniku. Zmarła na zapalenie płuc; zostawiła troje małoletnich dzieci. Zgłosiła córka Emma Schmidt."
   },
@@ -98,7 +98,7 @@
    "miejsce": "Bydgoszcz",
    "osoby": [
     ["zmarła", "Elżbieta", "Bajewska", "Schwarz", "72 lata", "wdowa po piwowarze", "Bydgoszcz"],
-    ["zgłaszająca", "", "Tiemann", "", "", "żona kancelisty Leopolda", ""]
+    ["zgłaszający", "", "Tiemann", "", "", "żona kancelisty Leopolda", ""]
    ],
    "uwagi": "Zmarła ze starości; zostawiła sześcioro pełnoletnich dzieci. Zgłosiła żona kancelisty Leopolda Tiemanna."
   },

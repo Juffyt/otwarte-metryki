@@ -89,7 +89,7 @@
     ["zmarły", "Jan Albert", "Tiebelt", "", "16 dni", "", "Bydgoszcz"],
     ["ojciec", "Adolf", "Tiebelt", "", "", "mistrz ślusarski", ""],
     ["matka", "Rozyna", "Tiebelt", "Fritz", "", "", ""],
-    ["zgłaszająca", "", "Preitzner", "", "", "żona siodlarza", ""]
+    ["zgłaszający", "", "Preitzner", "", "", "żona siodlarza", ""]
    ],
    "uwagi": "Urodzony 8 II 1856. Zmarł na konwulsje. Zgłosiła żona siodlarza Preitznera."
   },
@@ -105,7 +105,7 @@
    "miejsce": "Prądy",
    "osoby": [
     ["zmarła", "Anna Krystyna", "Schewe", "Hoffmann", "72 lata", "wdowa po komorniku", "Prądy"],
-    ["zgłaszająca", "Ludwika", "Tetzlaff", "Schewe", "", "córka, wdowa po robotniku", ""]
+    ["zgłaszający", "Ludwika", "Tetzlaff", "Schewe", "", "córka, wdowa po robotniku", ""]
    ],
    "uwagi": "Zmarła ze starości; zostawiła pełnoletnie dzieci. Zgłosiła córka Louise, wdowa po robotniku Tetzlaffie."
   },
